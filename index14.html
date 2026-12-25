@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>14. HTML-Таблиці (Стиль vs. Структура)</title>
+    <!-- Теги для підключення favicon -->
+    <link rel="icon" type="image/png" href="favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="shortcut icon" href="favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 26px auto;
+            max-width: 820px;
+            padding: 0 20px;
+            color: #1e293b;
+        }
+        h1 { color: #228b22; }
+        .back-link {
+            display: inline-block;
+            margin-bottom: 12px;
+            color: #15803d;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        /* Стилі, що діють ЛИШЕ на першу таблицю (#styled-table) */
+        #styled-table, #styled-table th, #styled-table td {
+            border: 1px solid #32cd32;
+            border-collapse: collapse;
+        }
+        #styled-table {
+            width: 75%;
+            margin: 20px auto;
+        }
+        #styled-table th, #styled-table td {
+            padding: 10px 12px;
+            text-align: left;
+        }
+        #styled-table th {
+            background-color: #dcfce7;
+            color: #14532d;
+        }
+        #styled-table tr:nth-child(even) td {
+            background-color: #f0fdf4;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <a class="back-link" href="index.html">&larr; Повернутися на головну (index.html)</a>
+        <h1>Етап 14: Робота з Таблицями</h1>
+        <h2>ПРИНЦИП: Відображення Даних</h2>
+        <p>
+            Таблиці слід використовувати лише для відображення структурованих даних (звіти, розклади), а не для дизайну макета сторінки.
+        </p>
+
+        <h3>Таблиця 1: Стилізована (З рамками, кольором та зебра-підсвіткою)</h3>
+        <p>Для цієї таблиці використано стилі з блоку <code>&lt;style&gt;</code> за селектором <code>#styled-table</code> (експеримент: додано <code>nth-child(even)</code> та новий рядок про <code>&lt;th&gt;</code>).</p>
+        <table id="styled-table">
+            <tr>
+                <th>Тег</th>
+                <th>Призначення</th>
+            </tr>
+            <tr>
+                <td>&lt;tr&gt;</td>
+                <td>Визначає рядок у таблиці</td>
+            </tr>
+            <tr>
+                <td>&lt;th&gt;</td>
+                <td>Визначає комірку заголовка таблиці (жирний текст, по центру)</td>
+            </tr>
+            <tr>
+                <td>&lt;td&gt;</td>
+                <td>Визначає комірку даних</td>
+            </tr>
+        </table>
+
+        <p>
+            <strong>Обов'язково:</strong> Зверніть увагу, як стилі (рамки, відступи, колір фону) значно покращують читабельність даних.
+        </p>
+
+        <hr>
+
+        <h3>Таблиця 2: Нестилізована (Чистий HTML)</h3>
+        <p>
+            Це базова таблиця без застосування будь-яких CSS-стилів. Вона показує, як браузер відображає голий HTML <code>&lt;table&gt;</code> за замовчуванням.
+        </p>
+        <table>
+            <tr>
+                <th>Тег</th>
+                <th>Призначення</th>
+            </tr>
+            <tr>
+                <td>&lt;tr&gt;</td>
+                <td>Визначає рядок у таблиці</td>
+            </tr>
+            <tr>
+                <td>&lt;td&gt;</td>
+                <td>Визначає комірку даних</td>
+            </tr>
+        </table>
+
+        <hr>
+
+        <h3>Таблиця 3: Персональне завдання — мої улюблені речі (чистий HTML без CSS)</h3>
+        <p>Нижче наведено нову таблицю без жодного CSS-стилю (без <code>id</code>, <code>class</code> або атрибута <code>style</code>):</p>
+        <table>
+            <tr>
+                <th>Категорія</th>
+                <th>Назва</th>
+                <th>Причина</th>
+            </tr>
+            <tr>
+                <td>Гра</td>
+                <td>Counter-Strike 2</td>
+                <td>Тактика, командна робота</td>
+            </tr>
+            <tr>
+                <td>Фільм</td>
+                <td>Інтерстеллар</td>
+                <td>Фантастика та емоції</td>
+            </tr>
+            <tr>
+                <td>Страва</td>
+                <td>Піца «Маргарита»</td>
+                <td>Сир і хрустке тісто</td>
+            </tr>
+            <tr>
+                <td>Місто</td>
+                <td>Львів</td>
+                <td>Атмосфера старого центру</td>
+            </tr>
+        </table>
+
+        <hr>
+        <p><small>Виконав: Слабко Роман, 11-Г клас</small></p>
+    </div>
+</body>
+</html>

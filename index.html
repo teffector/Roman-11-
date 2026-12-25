@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML 03 — Слабко Роман (11-Г)</title>
+    <meta name="description" content="Робота з інформатики 11_7_3 (HTML 03). Посилання на сторінки етапів 12–17. ВИКОНАВ СР (Слабко Роман, 11-Г).">
+    <meta name="author" content="Слабко Роман, 11-Г">
+    <!-- Теги для підключення favicon -->
+    <link rel="icon" type="image/png" href="favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="shortcut icon" href="favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: #e2e8f0;
+            min-height: 100vh;
+            padding: 36px 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        header {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            margin-bottom: 30px;
+            padding: 24px;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(148, 163, 184, 0.25);
+            border-radius: 16px;
+        }
+        header img {
+            width: 56px;
+            height: 56px;
+            border-radius: 12px;
+            flex-shrink: 0;
+        }
+        h1 {
+            margin: 0 0 6px;
+            font-size: 1.7rem;
+            color: #f8fafc;
+        }
+        .subtitle {
+            margin: 0;
+            color: #94a3b8;
+            font-size: 0.98rem;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 16px;
+        }
+        .card {
+            display: block;
+            text-decoration: none;
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 14px;
+            padding: 20px;
+            color: #f8fafc;
+            transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+        }
+        .card:hover {
+            transform: translateY(-3px);
+            border-color: #38bdf8;
+            box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+        }
+        .badge {
+            display: inline-block;
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: #0f172a;
+            background: #38bdf8;
+            padding: 3px 10px;
+            border-radius: 999px;
+            margin-bottom: 10px;
+        }
+        .card h2 {
+            margin: 0 0 8px;
+            font-size: 1.15rem;
+            color: #f8fafc;
+        }
+        .card p {
+            margin: 0;
+            font-size: 0.9rem;
+            line-height: 1.45;
+            color: #cbd5e1;
+        }
+        .file-name {
+            display: inline-block;
+            margin-top: 12px;
+            font-family: Consolas, monospace;
+            font-size: 0.85rem;
+            color: #facc15;
+        }
+        footer {
+            margin-top: 32px;
+            text-align: center;
+            font-size: 0.88rem;
+            color: #94a3b8;
+            border-top: 1px solid rgba(148, 163, 184, 0.2);
+            padding-top: 18px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="favicon.svg" alt="Іконка сайту R">
+            <div>
+                <h1>11_7_3 — Мова HTML та CSS (HTML 03)</h1>
+                <p class="subtitle">Виконав: <strong>Слабко Роман</strong>, 11-Г клас &bull; Набір навчальних сторінок (етапи 12–17)</p>
+            </div>
+        </header>
+
+        <main class="grid">
+            <a class="card" href="index12.html">
+                <span class="badge">Етап 12</span>
+                <h2>Іконка веб-сайту (Favicon)</h2>
+                <p>Підключення повного набору іконок (SVG, PNG, ICO, Apple Touch Icon) та веб-маніфесту PWA.</p>
+                <span class="file-name">index12.html &rarr;</span>
+            </a>
+
+            <a class="card" href="index13.html">
+                <span class="badge">Етап 13</span>
+                <h2>Заголовок і Meta-дані</h2>
+                <p>Тег <code>&lt;title&gt;</code>, SEO-опис <code>&lt;meta name="description"&gt;</code> із позначкою ВИКОНАВ СР та додаткові мета-теги.</p>
+                <span class="file-name">index13.html &rarr;</span>
+            </a>
+
+            <a class="card" href="index14.html">
+                <span class="badge">Етап 14</span>
+                <h2>HTML-таблиці</h2>
+                <p>Порівняння стилізованої та нестилізованої таблиці, плюс власна таблиця улюблених речей на чистому HTML.</p>
+                <span class="file-name">index14.html &rarr;</span>
+            </a>
+
+            <a class="card" href="index15.html">
+                <span class="badge">Етап 15</span>
+                <h2>HTML-списки</h2>
+                <p>Марковані (<code>&lt;ul&gt;</code>), нумеровані (<code>&lt;ol&gt;</code>) та список визначень (<code>&lt;dl&gt;</code>) з предмета «Правознавство».</p>
+                <span class="file-name">index15.html &rarr;</span>
+            </a>
+
+            <a class="card" href="index16.html">
+                <span class="badge">Етап 16</span>
+                <h2>Блокові та вбудовані елементи</h2>
+                <p>Візуалізація поведінки <code>&lt;div&gt;</code> і <code>&lt;span&gt;</code> та скріншот при мінімальній ширині вікна браузера.</p>
+                <span class="file-name">index16.html &rarr;</span>
+            </a>
+
+            <a class="card" href="index17.html">
+                <span class="badge">Етап 17</span>
+                <h2>Вбудовані стилі (Inline CSS)</h2>
+                <p>Застосування кількох CSS-властивостей через атрибут <code>style</code> на заголовках і параграфах (з синім <code>h3</code>).</p>
+                <span class="file-name">index17.html &rarr;</span>
+            </a>
+        </main>
+
+        <footer>
+            Слабко Роман &bull; 11-Г клас &bull; Інформатика (І семестр, 2026) &bull; Опубліковано на GitHub Pages
+        </footer>
+    </div>
+</body>
+</html>

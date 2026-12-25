@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>15. HTML-Списки</title>
+    <!-- Теги для підключення favicon -->
+    <link rel="icon" type="image/png" href="favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="shortcut icon" href="favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #faf5ff;
+            color: #1e293b;
+            max-width: 780px;
+            margin: 30px auto;
+            padding: 0 20px;
+            line-height: 1.6;
+        }
+        .back-link {
+            display: inline-block;
+            margin-bottom: 16px;
+            color: #6d28d9;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .card {
+            background: #ffffff;
+            border: 1px solid #ddd6fe;
+            border-radius: 12px;
+            padding: 24px;
+            box-shadow: 0 4px 12px rgba(109, 40, 217, 0.08);
+        }
+        h1 {
+            color: #4c1d95;
+            margin-top: 0;
+        }
+        h2 {
+            color: #8a2be2;
+            border-bottom: 1px dotted #8a2be2;
+            padding-bottom: 5px;
+        }
+        ul.square-list {
+            list-style-type: square;
+        }
+        dl {
+            background: #f5f3ff;
+            border-left: 4px solid #8a2be2;
+            border-radius: 6px;
+            padding: 14px 20px;
+        }
+        dt {
+            font-weight: 700;
+            color: #5b21b6;
+            margin-top: 10px;
+        }
+        dt:first-child {
+            margin-top: 0;
+        }
+        dd {
+            margin: 4px 0 8px 20px;
+            color: #334155;
+        }
+    </style>
+</head>
+<body>
+    <a class="back-link" href="index.html">&larr; Повернутися на головну (index.html)</a>
+    <div class="card">
+        <h1>Етап 15: Марковані, Нумеровані та Списки Визначень</h1>
+        <h2>ПРИНЦИП: Організація Інформації</h2>
+        <p>
+            Списки дозволяють організувати елементи у вигляді логічного переліку. Для кожного пункту в <code>&lt;ul&gt;</code> та <code>&lt;ol&gt;</code> використовується тег <code>&lt;li&gt;</code>.
+        </p>
+
+        <h3>Маркований Список (Unordered List - &lt;ul&gt;)</h3>
+        <ul>
+            <li>Кава</li>
+            <li>Чай</li>
+            <li>Молоко</li>
+        </ul>
+
+        <h3>Експеримент: маркований список із квадратними маркерами (<code>list-style-type: square</code>)</h3>
+        <ul class="square-list">
+            <li>Монітор</li>
+            <li>Клавіатура</li>
+            <li>Ігрова миша</li>
+        </ul>
+
+        <h3>Нумерований Список (Ordered List - &lt;ol&gt;)</h3>
+        <ol>
+            <li>Крок перший (автоматично 1.)</li>
+            <li>Крок другий (автоматично 2.)</li>
+            <li>Крок третій (автоматично 3.)</li>
+        </ol>
+
+        <h3>Експеримент: нумерований список із римською нумерацією (<code>type="I"</code>)</h3>
+        <ol type="I">
+            <li>Створити HTML-файли</li>
+            <li>Перевірити сторінки у браузері</li>
+            <li>Опублікувати сайт на GitHub Pages</li>
+        </ol>
+
+        <p>
+            <strong>Обов'язково:</strong> Зверніть увагу, що <code>&lt;ol&gt;</code> автоматично додає номери, а <code>&lt;ul&gt;</code> — маркери.
+        </p>
+
+        <hr>
+
+        <h2>Персональне завдання: список визначень (&lt;dl&gt;) — предмет «Правознавство»</h2>
+        <dl>
+            <dt>Конституція</dt>
+            <dd>Основний закон держави, який має найвищу юридичну силу та закріплює засади суспільного і державного ладу, права та свободи людини.</dd>
+
+            <dt>Закон</dt>
+            <dd>Нормативно-правовий акт вищого представницького органу державної влади (парламенту), що регулює найважливіші суспільні відносини.</dd>
+
+            <dt>Правопорушення</dt>
+            <dd>Суспільно шкідливе винне діяння (дія або бездіяльність) деліктоздатної особи, яке порушує норми права та тягне юридичну відповідальність.</dd>
+
+            <dt>Презумпція невинуватості</dt>
+            <dd>Конституційний принцип, згідно з яким особа вважається невинуватою у вчиненні злочину, доки її вину не буде доведено в законному порядку і встановлено обвинувальним вироком суду.</dd>
+
+            <dt>Юридична відповідальність</dt>
+            <dd>Передбачений нормами права обов'язок правопорушника зазнати державного примусу та несприятливих наслідків за скоєне правопорушення.</dd>
+        </dl>
+
+        <hr>
+        <p><small>Виконав: Слабко Роман, 11-Г клас</small></p>
+    </div>
+</body>
+</html>

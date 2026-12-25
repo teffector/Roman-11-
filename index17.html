@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>17. Стилі HTML - Вбудовані Стилі CSS</title>
+    <!-- Теги для підключення favicon -->
+    <link rel="icon" type="image/png" href="favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="shortcut icon" href="favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
+</head>
+<body style="font-family: 'Segoe UI', Arial, sans-serif; background-color: #f1f5f9; color: #1e293b; margin: 24px auto; max-width: 780px; padding: 0 20px; line-height: 1.6;">
+    <div style="background-color: #ffffff; border: 1px solid #cbd5e1; border-radius: 12px; padding: 24px; box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);">
+        <p style="margin-top: 0;">
+            <a href="index.html" style="color: #1d4ed8; text-decoration: none; font-weight: 600;">&larr; Повернутися на головну (index.html)</a>
+        </p>
+
+        <h1 style="color: #0f172a; border-bottom: 3px solid #2563eb; padding-bottom: 8px; letter-spacing: 0.4px;">
+            Етап 17: Вбудовані Стилі (Inline CSS)
+        </h1>
+
+        <h2 style="color: #334155; font-size: 1.15rem; margin-top: 16px;">
+            ПРИНЦИП: Локальне Стилізування
+        </h2>
+
+        <p style="font-size: 16px; color: #475569; background-color: #f8fafc; padding: 10px 14px; border-left: 4px solid #64748b; border-radius: 4px;">
+            Це найпростіший, але найменш рекомендований для великих сайтів спосіб застосувати стилі, використовуючи атрибут <code>style</code> безпосередньо в тезі HTML.
+        </p>
+
+        <h3 style="color: blue; background-color: #dbeafe; padding: 12px 16px; border-radius: 6px; border-left: 5px solid blue;">
+            Цей заголовок змінено на синій (color: blue) і має блакитний фон
+        </h3>
+
+        <p style="font-size: 18px; font-weight: bold; text-decoration: underline; color: #1e40af; letter-spacing: 0.5px;">
+            Цей параграф жирний, підкреслений, синій, має збільшений шрифт та розширений міжлітерний інтервал.
+        </p>
+
+        <p style="color: #065f46; background-color: #d1fae5; border: 1px dashed #059669; padding: 12px; border-radius: 8px; text-align: center; font-style: italic;">
+            Експеримент: комбінація 6 вбудованих властивостей CSS в одному тезі &lt;p&gt; (колір тексту, фон, пунктирна рамка, внутрішні відступи, скруглення та вирівнювання по центру).
+        </p>
+
+        <p>
+            Формат завжди: <strong>властивість: значення;</strong>. Властивості розділяються крапкою з комою (<code>;</code>).
+        </p>
+        <p>
+            <strong>Обов'язково:</strong> значення <code>color</code> у тезі <code>&lt;h3&gt;</code> успішно змінено на <code>blue</code>.
+        </p>
+        <hr style="border: none; border-top: 1px solid #cbd5e1; margin: 18px 0;">
+        <p style="margin-bottom: 0; font-size: 0.9rem; color: #64748b;">Виконав: Слабко Роман, 11-Г клас</p>
+    </div>
+</body>
+</html>

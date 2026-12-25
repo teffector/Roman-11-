@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>16. Блокові та Вбудовані Елементи</title>
+    <!-- Теги для підключення favicon -->
+    <link rel="icon" type="image/png" href="favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="shortcut icon" href="favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #f8fafc;
+            color: #1e293b;
+            margin: 20px;
+            line-height: 1.5;
+        }
+        .back-link {
+            display: inline-block;
+            margin-bottom: 12px;
+            color: #ea580c;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .block-element {
+            /* Блоковий: займає 100% доступної ширини і починається з нового рядка */
+            border: 2px dashed #ff7f50;
+            background-color: #fff0e0;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-radius: 6px;
+        }
+        .block-alt {
+            border: 2px solid #2563eb;
+            background-color: #dbeafe;
+            padding: 8px 10px;
+            margin-bottom: 12px;
+            border-radius: 6px;
+        }
+        .inline-element {
+            /* Вбудований: займає лише місце контенту і залишається у тому самому рядку */
+            border: 2px solid #00bfff;
+            background-color: #e0f8ff;
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+        .inline-alt {
+            border: 2px dotted #16a34a;
+            background-color: #dcfce7;
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+        .screenshot-box {
+            margin-top: 24px;
+            padding: 16px;
+            background-color: #ffffff;
+            border: 2px solid #cbd5e1;
+            border-radius: 10px;
+        }
+        .screenshot-box img {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #94a3b8;
+            border-radius: 6px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <a class="back-link" href="index.html">&larr; Повернутися на головну (index.html)</a>
+        <h1>Етап 16: Блок vs Вбудований Елемент</h1>
+        <h2>ПРИНЦИП: Потік Документа (Document Flow)</h2>
+        <p>Це ключова відмінність для розуміння верстки за допомогою CSS.</p>
+
+        <h3>Приклад Блокових Елементів (&lt;div&gt; та &lt;p&gt;)</h3>
+        <div class="block-element">
+            Я — &lt;div&gt; (блоковий). Я займаю ВСЮ доступну ширину, а наступний контент піде з НОВОГО РЯДКА.
+        </div>
+        <p class="block-alt">
+            Експеримент: я — тег &lt;p&gt;, також блоковий елемент. При звуженні вікна моя ширина автоматично зменшується разом із вікном.
+        </p>
+
+        <h3>Приклад Вбудованих Елементів (&lt;span&gt; та &lt;strong&gt;)</h3>
+        <p>
+            Текст іде тут, і ось
+            <span class="inline-element">це — &lt;span&gt; (вбудований)</span>. Бачите? Він знаходиться поруч,
+            <span class="inline-element">не розриваючи потік тексту</span>, а ще поруч
+            <strong class="inline-alt">&lt;strong&gt; (теж вбудований)</strong>.
+        </p>
+        <p>
+            <strong>Обов'язково:</strong> Збережіть і подивіться на рамки. Помаранчева пунктирна рамка (блоковий <code>&lt;div&gt;</code>) розтягнута на всю ширину, а блакитні рамки (<code>&lt;span&gt;</code>) обгортають лише власний текст і при звуженні вікна переносяться на новий рядок.
+        </p>
+
+        <hr>
+
+        <div class="screenshot-box">
+            <h3>Скріншот при мінімальній ширині вікна браузера</h3>
+            <p>Коли правий край вікна браузера звужено до мінімуму, блокові елементи стискаються по ширині екрана, а вбудовані елементи переносяться всередині рядка тексту.</p>
+            <img src="screenshot16.png" alt="Скріншот index16.html при мінімальній ширині вікна браузера">
+        </div>
+
+        <hr>
+        <p><small>Виконав: Слабко Роман, 11-Г клас</small></p>
+    </div>
+</body>
+</html>

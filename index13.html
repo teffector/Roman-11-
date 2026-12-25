@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>13. Заголовок та Опис Сторінки (Meta) — СР</title>
+    <!-- Теги для підключення favicon -->
+    <link rel="icon" type="image/png" href="favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="shortcut icon" href="favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
+    <meta name="description" content="Це офіційний конспект-завдання для початківців із вивчення мови HTML. Вивчаємо структуру, елементи, мета-дані та стилі. ВИКОНАВ СР (Слабко Роман, 11-Г).">
+    <meta name="author" content="Слабко Роман (СР), 11-Г">
+    <meta name="keywords" content="HTML, meta description, SEO, заголовок сторінки, інформатика 11-Г">
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #fff7ed;
+            color: #1f2937;
+            max-width: 780px;
+            margin: 30px auto;
+            padding: 0 20px;
+            line-height: 1.6;
+        }
+        .back-link {
+            display: inline-block;
+            margin-bottom: 16px;
+            color: #c2410c;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .card {
+            background: #ffffff;
+            border: 1px solid #fed7aa;
+            border-radius: 12px;
+            padding: 24px;
+            box-shadow: 0 4px 12px rgba(194, 65, 12, 0.08);
+        }
+        h1 {
+            color: #ff4500;
+            margin-top: 0;
+        }
+        h2 {
+            color: #9a3412;
+        }
+        .meta-preview {
+            background: #f8fafc;
+            border: 1px solid #cbd5e1;
+            border-left: 4px solid #ff4500;
+            border-radius: 8px;
+            padding: 14px 18px;
+            margin: 18px 0;
+        }
+        .meta-preview .serp-title {
+            color: #1a0dab;
+            font-size: 1.15rem;
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+        .meta-preview .serp-url {
+            color: #006621;
+            font-size: 0.85rem;
+            margin-bottom: 6px;
+        }
+        .meta-preview .serp-desc {
+            color: #4d5156;
+            font-size: 0.94rem;
+            margin: 0;
+        }
+        code {
+            background: #ffedd5;
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <a class="back-link" href="index.html">&larr; Повернутися на головну (index.html)</a>
+    <div class="card">
+        <h1>Етап 13: Заголовок HTML-сторінки (Meta-дані)</h1>
+        <h2>ПРИНЦИП: Оптимізація та Ідентифікація</h2>
+        <p>
+            Тег <code>&lt;meta name="description"&gt;</code> не відображається безпосередньо у тексті сторінки, але він критично важливий для пошукових систем (SEO). Його зміст часто показується у результатах пошукової видачі Google.
+        </p>
+
+        <h3>Експеримент: приклад відображення сторінки у пошуку</h3>
+        <div class="meta-preview">
+            <div class="serp-title">13. Заголовок та Опис Сторінки (Meta) — СР</div>
+            <div class="serp-url">https://example.github.io/html03/index13.html</div>
+            <p class="serp-desc">Це офіційний конспект-завдання для початківців із вивчення мови HTML. Вивчаємо структуру, елементи, мета-дані та стилі. <strong>ВИКОНАВ СР (Слабко Роман, 11-Г).</strong></p>
+        </div>
+
+        <p>
+            <strong>Додатково додані мета-теги:</strong> <code>&lt;meta name="author"&gt;</code> (автор сторінки) та <code>&lt;meta name="keywords"&gt;</code> (ключові слова).
+        </p>
+        <p>
+            <strong>Перевірте:</strong> натисніть <code>Ctrl + U</code> у браузері, щоб відкрити вихідний код і переконатися, що тег <code>&lt;meta name="description"&gt;</code> містить напис <strong>ВИКОНАВ СР</strong>.
+        </p>
+        <hr>
+        <p><small>Автор: Слабко Роман (СР), 11-Г клас</small></p>
+    </div>
+</body>
+</html>

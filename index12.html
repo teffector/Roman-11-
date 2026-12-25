@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 12. HTML-іконка веб-сайту (Favicon) -->
+    <title>12. Сторінка з Favicon — Слабко Роман</title>
+    <meta name="description" content="Етап 12: підключення набору favicon (PNG, SVG, ICO, Apple Touch Icon) та site.webmanifest. Виконав Слабко Роман, 11-Г.">
+    <!-- Теги для підключення favicon -->
+    <link rel="icon" type="image/png" href="favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="shortcut icon" href="favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #f8fafc;
+            color: #1e293b;
+            max-width: 780px;
+            margin: 30px auto;
+            padding: 0 20px;
+            line-height: 1.6;
+        }
+        .back-link {
+            display: inline-block;
+            margin-bottom: 16px;
+            color: #0284c7;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .back-link:hover {
+            text-decoration: underline;
+        }
+        .card {
+            background: #ffffff;
+            border: 1px solid #cbd5e1;
+            border-radius: 12px;
+            padding: 24px;
+            box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+        }
+        h1 {
+            color: #0f172a;
+            margin-top: 0;
+        }
+        h2 {
+            color: #0284c7;
+        }
+        .icon-preview {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            background: #eff6ff;
+            border: 1px solid #bfdbfe;
+            border-radius: 10px;
+            padding: 14px 18px;
+            margin: 18px 0;
+        }
+        .icon-preview img {
+            border-radius: 10px;
+            border: 1px solid #94a3b8;
+        }
+        code {
+            background: #e2e8f0;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 0.92em;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 14px;
+        }
+        th, td {
+            border: 1px solid #cbd5e1;
+            padding: 8px 10px;
+            text-align: left;
+        }
+        th {
+            background: #0f172a;
+            color: #f8fafc;
+        }
+    </style>
+</head>
+<body>
+    <a class="back-link" href="index.html">&larr; Повернутися на головну (index.html)</a>
+    <div class="card">
+        <h1>Етап 12: Іконка Веб-сайту (Favicon)</h1>
+        <p>Іконка — це маленьке висококонтрастне зображення, що відображається на вкладці браузера, допомагаючи користувачеві швидко знайти потрібну сторінку серед багатьох вкладок.</p>
+
+        <h2>Принцип: Брендинг та UX</h2>
+        <p>Favicon покращує досвід користувача (UX), дозволяючи ідентифікувати сайт у вкладках, закладках та на домашньому екрані смартфона.</p>
+
+        <div class="icon-preview">
+            <img src="favicon-96x96.png" alt="PNG Favicon 96x96" width="64" height="64">
+            <img src="favicon.svg" alt="SVG Favicon" width="48" height="48">
+            <img src="favicon.ico" alt="ICO Favicon" width="32" height="32">
+            <div>
+                <strong>Експеримент: створено власну висококонтрастну іконку «R»</strong><br>
+                Відображається в трьох форматах: PNG (96&times;96), SVG (векторна) та ICO (16/32/48 px).
+            </div>
+        </div>
+
+        <h3>Підключені файли іконок та конфігурації</h3>
+        <table>
+            <tr>
+                <th>Файл</th>
+                <th>Призначення</th>
+            </tr>
+            <tr>
+                <td><code>favicon-96x96.png</code></td>
+                <td>Растрова іконка 96&times;96 px для браузерів і закладок</td>
+            </tr>
+            <tr>
+                <td><code>favicon.svg</code></td>
+                <td>Векторна іконка для екранів високої роздільної здатності</td>
+            </tr>
+            <tr>
+                <td><code>favicon.ico</code></td>
+                <td>Класичний багаторозмірний формат (сумісність зі старими браузерами)</td>
+            </tr>
+            <tr>
+                <td><code>apple-touch-icon.png</code></td>
+                <td>Іконка 180&times;180 px для iPhone та iPad</td>
+            </tr>
+            <tr>
+                <td><code>site.webmanifest</code></td>
+                <td>JSON-маніфест веб-додатку (PWA) з іконками 192&times;192 та 512&times;512 px</td>
+            </tr>
+        </table>
+
+        <p><a href="https://google.com" target="_blank" rel="noopener">Перейти на Google</a></p>
+        <hr>
+        <p><strong>Перевірте вкладку браузера:</strong> ліворуч від заголовка має відображатися темно-синя іконка з літерою <strong>R</strong>.</p>
+        <p><small>Виконав: Слабко Роман, 11-Г клас</small></p>
+    </div>
+</body>
+</html>
